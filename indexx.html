@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tengrinews | Новости по твоему местоположению</title>
+    <link rel="stylesheet" href="styls.css">
+</head>
+<body>
+    <div class="background-left"></div>   <div class="background-right"></div>  <div class="content-wrapper">         <header class="header">
+            <h1>Tengrinews</h1>
+            <div class="theme-switch-wrapper">
+                <label class="theme-switch" for="checkbox">
+                    <input type="checkbox" id="checkbox" />
+                    <div class="slider round"></div>
+                </label>
+                <button id="update-location-btn">Обновить местоположение</button>
+            </div>
+        </header>
+
+        <main class="container">
+            <h2 id="region-title">Загрузка новостей...</h2>
+
+            <div class="controls">
+                <input type="text" id="search-input" placeholder="Поиск по новостям (заголовок, описание)...">
+                <button id="filter-date-btn" style="background-color: #E2E2E2; color: #333; border: 1px solid #ccc;">Фильтр по дате</button>
+            </div>
+
+            <div id="news-container" class="news-grid">
+            </div>
+
+            <p id="error-message" class="hidden">
+                Не удалось определить ваше местоположение 
+            </p>
+            <p style="margin-top: 30px; text-align: center; color: #666;">Комментарии...</p>
+        </main>
+    </div>
+
+    <script type="module" src="geolocation.js"></script> 
+    <script type="module" src="app.js"></script> 
+</body>
+</html>

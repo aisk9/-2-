@@ -1,0 +1,42 @@
+{
+  "KZ": [
+    {
+      "title": "Новый ІТ-хаб в Астане",
+      "description": "Открылся центр для стартапов",
+      "image": "https://avatars.mds.yandex.net/get-altay/6145018/2a000001835aaf3bdcf7593112663ade2519/XXL_height",
+      "link": "https://astanahub.com/ru/"
+    },
+    {
+      "title": "Развитие 5G в Казахстане",
+      "description": "Оператор связи запустил 5G в Алматы",
+      "image": "https://img.kapital.kz/t44ezRowEKg/bG9jYWw6Ly8vZC9lL2UvYi9jLzM3ZTBiNzc3Y2Y2ZDBmNDRhNTNhMGVmZDQwMC5qcGc",
+      "link": "https://digitalbusiness.kz/2024-10-31/5g-v-kazahstane-gde-rabotaet-i-kak-podklyuchit/"
+    },
+    {
+      "title": "Странная авыария...",
+      "description": "Житель алматы врезался на велосипеде в деревенский туалет",
+      "image": "https://avatars.mds.yandex.net/i?id=66fc8fbf370795bd2aa7f0f02ced384e38f4ca37-12569572-images-thumbs&n=13",
+      "link": "https://www.olx.kz/alma-ata/q-велосипед/"
+    },
+    {
+      "title": "Богатство за 5 секунд",
+      "description": "Житель алматы нашел нефть у себя в туалете.",
+      "image": "https://liter.kz/cache/imagine/1200/uploads/news/2022/06/04/629b116f2d5fa598647103.jpg",
+      "link": "https://www.gov.kz/memleket/entities/energo/activities/179?lang=ru"
+    },
+    {
+      "title": "Финансирование стартапов",
+      "description": "Одобрены новые гранты для молодых студентов.",
+      "image": "https://avatars.mds.yandex.net/i?id=4878422ff887c85b61046f4f21eb737b13af9a4e-10350639-images-thumbs&n=13",
+      "link": "https://www.adultswim.com/etcetera/elastic-man/"
+    }
+  ],
+  "DEFAULT": [
+    {
+      "title": "Новости технологий со всего мира",
+      "description": "Подборка самых интересных ІТ-событий недели.",
+      "image": "https://avatars.mds.yandex.net/i?id=16df3ce741d4cb6b71d0c9b4ddcfa7f366c30548-10628463-images-thumbs&n=13",
+      "link": "https://www.adultswim.com/etcetera/elastic-man/"
+    }
+  ]
+}
